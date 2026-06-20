@@ -115,22 +115,22 @@ General workflow:
 The extrinsic calibration page provides a list of court reference points. Mark
 the matching visible point on the frozen camera image. The available points are:
 
-| Point | Court location |
-|---:|---|
-| 0 | Right-top outer court corner |
-| 1 | Right key / free-throw-lane top point |
-| 2 | Right key / free-throw-lane bottom point |
-| 3 | Right-bottom outer court corner |
-| 4 | Center-side key top point on the right half |
-| 5 | Center-side key bottom point on the right half |
-| 6 | Center-line top sideline point |
-| 7 | Center-line bottom sideline point |
-| 8 | Center-side key top point on the left half |
-| 9 | Center-side key bottom point on the left half |
-| 10 | Left-top outer court corner |
-| 11 | Left key / free-throw-lane top point |
-| 12 | Left key / free-throw-lane bottom point |
-| 13 | Left-bottom outer court corner |
+| Point | Court location                                 |
+| ----: | ---------------------------------------------- |
+|     0 | Right-top outer court corner                   |
+|     1 | Right key / free-throw-lane top point          |
+|     2 | Right key / free-throw-lane bottom point       |
+|     3 | Right-bottom outer court corner                |
+|     4 | Center-side key top point on the right half    |
+|     5 | Center-side key bottom point on the right half |
+|     6 | Center-line top sideline point                 |
+|     7 | Center-line bottom sideline point              |
+|     8 | Center-side key top point on the left half     |
+|     9 | Center-side key bottom point on the left half  |
+|    10 | Left-top outer court corner                    |
+|    11 | Left key / free-throw-lane top point           |
+|    12 | Left key / free-throw-lane bottom point        |
+|    13 | Left-bottom outer court corner                 |
 
 Court landmark diagram:
 
@@ -220,26 +220,26 @@ model_direction = RIGHT -> visca_direction should be RIGHT
 
 Useful fields in `command_log.jsonl`:
 
-| Field | Meaning |
-|---|---|
-| `recording_t` | seconds since recording started |
-| `frame_index` | recorded video frame number |
-| `detections` | number of detected people |
-| `model_direction` | model decision: left, right, or hold |
-| `visca_direction` | VISCA command sent to camera |
-| `match_status` | whether model direction and VISCA direction agree |
-| `position_angle` / `angle` | decoded PTZ pan angle |
-| `command_profile` | VISCA command profile used |
+| Field                      | Meaning                                           |
+| -------------------------- | ------------------------------------------------- |
+| `recording_t`              | seconds since recording started                   |
+| `frame_index`              | recorded video frame number                       |
+| `detections`               | number of detected people                         |
+| `model_direction`          | model decision: left, right, or hold              |
+| `visca_direction`          | VISCA command sent to camera                      |
+| `match_status`             | whether model direction and VISCA direction agree |
+| `position_angle` / `angle` | decoded PTZ pan angle                             |
+| `command_profile`          | VISCA command profile used                        |
 
 ---
 
 ## Main Pages
 
-| Page | Purpose |
-|---|---|
-| Configuration | Connect USB camera and VISCA PTZ camera |
-| Calibration | Run intrinsic and extrinsic calibration |
-| Controls | Preview, record, run AI tracking, inspect logs |
+| Page          | Purpose                                        |
+| ------------- | ---------------------------------------------- |
+| Configuration | Connect USB camera and VISCA PTZ camera        |
+| Calibration   | Run intrinsic and extrinsic calibration        |
+| Controls      | Preview, record, run AI tracking, inspect logs |
 
 ---
 
