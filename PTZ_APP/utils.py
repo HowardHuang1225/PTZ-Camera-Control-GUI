@@ -101,7 +101,7 @@ def get_boundary_points(rvec, tvec, K, samples_per_edge=50):
 
     return boundary_pts_2d
 
-def get_court_region(rvec, tvec, K, frame_w=1280, frame_h=720):  # ← add size params
+def get_court_region(rvec, tvec, K, frame_w=1920, frame_h=1080):  # ← add size params
     img_box = box(0, 0, frame_w, frame_h)
     pts = get_boundary_points(rvec, tvec, K)
     poly = Polygon(pts)
@@ -128,6 +128,6 @@ def pan(deg, rvec, tvec):
 
 def isOnCourt(court, point, min_dist_to_boundary=10):
     p = Point(point[0], point[1])
-    if court.contains(p) and court.exterior.distance(p) > min_dist_to_boundary:
+    if court.contains(p) and court.exterior.distance(p) > 40:
         return True
     return False

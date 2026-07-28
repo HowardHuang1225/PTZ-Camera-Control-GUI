@@ -208,11 +208,14 @@ class DetectionWorker(QThread):
                         )
 
                     # Map detection to heatmap cell
-                    col = (x1 + x2) // 80
-                    row = y2 // 40
+                    col = (x1 + x2) // 120
+                    row = y2 // 60
                     if 0 < row < 18 and 0 < col < 32:
                         heatmap[row, col] = 1
-
+                else:
+                    if debug:
+                        cv2.rectangle(frame, (x1, y1), (x2, y2), (255, 0, 0), 2)
+                                                
             # ── Observation buffer ────────────────────────────────────
             if len(self.obs_list) == 0:
                 # Pre-fill buffer on first frame so model always gets 64 frames

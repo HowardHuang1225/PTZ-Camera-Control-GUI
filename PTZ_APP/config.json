@@ -5,7 +5,7 @@
     "auto_connect": false,
     "raw_visca": false,
     "command_profile": "default",
-    "last_connected": "2026-06-14T14:25:53.500122"
+    "last_connected": "2026-07-28T13:31:00.327230"
   },
   "usb_camera": {
     "device_index": 0,
@@ -14,7 +14,7 @@
   },
   "calibration": {
     "last_intrinsic_date": null,
-    "last_extrinsic_date": "2026-06-03T14:34:01.935546",
-    "active_camera_json": "/Users/darrendirgo/Documents/GitHub/PTZ-Camera-Control-GUI/PTZ_APP/calibration_data/camera_center_3Jun.json"
+    "last_extrinsic_date": "2026-07-28T13:30:31.054514",
+    "active_camera_json": "C:/Users/CGVMISLAB/Desktop/PTZ-Camera-Control-GUI/PTZ_APP/calibration_data/0728_right.json"
   }
 }

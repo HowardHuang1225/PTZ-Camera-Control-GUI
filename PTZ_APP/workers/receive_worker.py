@@ -18,7 +18,7 @@ class ReceiveWorker(QThread):
         sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         if hasattr(socket, 'SO_REUSEPORT'):
             sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEPORT, 1)
-        sock.bind(("192.168.1.163", self.port)) #HARDCODED LAPTOP/DEVICE PORT
+        sock.bind(("192.168.1.10", self.port)) #HARDCODED LAPTOP/DEVICE PORT
         #sock.bind(("0.0.0.0", self.port))
         sock.settimeout(1.0)
         try:
